@@ -1,5 +1,5 @@
 public class Test{
   public static void main(String[] args){
-    System.out.print("Hello jenkins");
+    System.out.print("Hello webhook");
 }
 }
